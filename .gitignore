@@ -1,0 +1,26 @@
+# Secrets and runtime data
+.env
+.env.local
+data/credentials.json
+data/token.json
+data/*.json
+
+# Logs and temp files
+logs/
+temp/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
